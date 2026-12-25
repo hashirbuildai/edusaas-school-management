@@ -1,0 +1,22 @@
+name = "edusaas-school"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "public"
+
+# Create in Cloudflare dashboard / Wrangler, then bind in Pages Settings > Bindings
+# (or uncomment and fill IDs):
+# D1: binding DB -> edusaas-db
+# KV: binding SESSIONS -> edusaas-sessions
+# KV: binding FILES_KV -> edusaas-files
+#
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "edusaas-db"
+# database_id = "REPLACE_WITH_D1_ID"
+#
+# [[kv_namespaces]]
+# binding = "SESSIONS"
+# id = "REPLACE_WITH_KV_ID"
+#
+# [[kv_namespaces]]
+# binding = "FILES_KV"
+# id = "REPLACE_WITH_FILES_KV_ID"
